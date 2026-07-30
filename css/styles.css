@@ -1,0 +1,332 @@
+/* Matilda — estilos personalizados */
+
+.glass {
+  background: rgba(255, 255, 255, 0.76);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow:
+    0 26px 58px rgba(17, 17, 17, 0.14),
+    0 10px 22px rgba(17, 17, 17, 0.08);
+}
+
+.glass-dark {
+  background: rgba(17, 17, 17, 0.56);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow:
+    0 26px 58px rgba(17, 17, 17, 0.22),
+    0 10px 22px rgba(17, 17, 17, 0.1);
+}
+
+.panel-card {
+  box-shadow:
+    0 26px 58px rgba(17, 17, 17, 0.14),
+    0 10px 22px rgba(17, 17, 17, 0.08);
+}
+
+.mesh {
+  background:
+    radial-gradient(ellipse 80% 50% at 10% 0%, rgba(255, 208, 224, 0.55), transparent 55%),
+    radial-gradient(ellipse 60% 40% at 90% 10%, rgba(255, 232, 240, 0.7), transparent 50%),
+    radial-gradient(ellipse 50% 40% at 50% 100%, rgba(255, 208, 224, 0.35), transparent 55%),
+    #ffffff;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.75s ease, transform 0.75s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.petal-field {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.rose-petal {
+  position: absolute;
+  width: var(--size, 18px);
+  height: calc(var(--size, 18px) * 1.15);
+  opacity: 0;
+  will-change: transform, opacity;
+  filter: drop-shadow(0 4px 6px rgba(212, 107, 146, 0.15));
+}
+
+.rose-petal::before,
+.rose-petal::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 80% 0 55% 50% / 55% 0 80% 50%;
+  background: var(--petal-color, linear-gradient(145deg, #ffd0e0 0%, #f7b0c8 45%, #e889ab 100%));
+}
+
+.rose-petal::after {
+  transform: scaleX(-1) rotate(-18deg);
+  opacity: 0.85;
+  filter: brightness(1.05);
+}
+
+.rose-petal.fall {
+  animation: petal-fall var(--dur, 11s) linear forwards;
+}
+
+@keyframes petal-fall {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -8vh, 0) rotate(0deg) scale(0.85);
+  }
+  8% {
+    opacity: var(--op, 0.75);
+  }
+  25% {
+    transform: translate3d(var(--x1, 30px), 20vh, 0) rotate(90deg) scale(1);
+  }
+  50% {
+    transform: translate3d(var(--x2, -40px), 48vh, 0) rotate(180deg) scale(0.95);
+  }
+  75% {
+    opacity: var(--op, 0.75);
+    transform: translate3d(var(--x3, 50px), 74vh, 0) rotate(270deg) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--x4, -20px), 108vh, 0) rotate(360deg) scale(0.9);
+  }
+}
+
+.btn-ink {
+  transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-ink:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(17, 17, 17, 0.14);
+}
+
+.btn-blush {
+  transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-blush:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(232, 137, 171, 0.28);
+}
+
+.stars {
+  color: #f5b942;
+  letter-spacing: 0.08em;
+}
+
+.stars-4-5 {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.08em;
+  letter-spacing: 0;
+}
+
+.stars-4-5::before {
+  content: "★★★★";
+  letter-spacing: 0.08em;
+}
+
+.stars-4-5::after {
+  content: "★";
+  background: linear-gradient(90deg, #f5b942 50%, #e5e5e5 50%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+/* Flatpickr — tema rosita Matilda */
+.flatpickr-calendar {
+  border-radius: 1.25rem !important;
+  border: 1px solid #ffd0e0 !important;
+  box-shadow: 0 22px 50px rgba(17, 17, 17, 0.14) !important;
+  font-family: "Outfit", sans-serif !important;
+  overflow: hidden;
+  max-width: 100%;
+  box-sizing: border-box !important;
+}
+
+.flatpickr-calendar.matilda-fp {
+  width: var(--fp-width, 100%) !important;
+}
+
+.flatpickr-calendar.matilda-fp .flatpickr-rContainer,
+.flatpickr-calendar.matilda-fp .flatpickr-days,
+.flatpickr-calendar.matilda-fp .dayContainer {
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+}
+
+.flatpickr-calendar.matilda-fp .flatpickr-day {
+  width: 14.2857% !important;
+  max-width: 14.2857% !important;
+  height: 2.35rem !important;
+  line-height: 2.35rem !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+}
+
+.flatpickr-calendar.matilda-fp.noCalendar {
+  width: var(--fp-width, 100%) !important;
+}
+
+.flatpickr-calendar.matilda-fp .flatpickr-time {
+  max-width: 100%;
+  height: 108px !important;
+  line-height: normal !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0 !important;
+}
+
+.flatpickr-months .flatpickr-month,
+.flatpickr-current-month .flatpickr-monthDropdown-months,
+span.flatpickr-weekday {
+  fill: #111 !important;
+  color: #111 !important;
+}
+
+.flatpickr-months .flatpickr-prev-month:hover svg,
+.flatpickr-months .flatpickr-next-month:hover svg {
+  fill: #e889ab !important;
+}
+
+.flatpickr-day.selected,
+.flatpickr-day.startRange,
+.flatpickr-day.endRange,
+.flatpickr-day.selected:hover,
+.flatpickr-day.selected:focus {
+  background: #e889ab !important;
+  border-color: #e889ab !important;
+  color: #fff !important;
+}
+
+.flatpickr-day.today {
+  border-color: #f7b0c8 !important;
+}
+
+.flatpickr-day:hover {
+  background: #ffe8f0 !important;
+  border-color: #ffe8f0 !important;
+}
+
+.flatpickr-day.today:hover {
+  background: #ffd0e0 !important;
+  border-color: #f7b0c8 !important;
+  color: #111 !important;
+}
+
+.flatpickr-calendar.matilda-fp .flatpickr-time .numInputWrapper {
+  height: 96px !important;
+  width: 4.5rem !important;
+  display: flex !important;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.flatpickr-calendar.matilda-fp .flatpickr-time input.flatpickr-hour,
+.flatpickr-calendar.matilda-fp .flatpickr-time input.flatpickr-minute {
+  font-size: 1.05rem !important;
+  font-weight: 400;
+  height: 40px !important;
+  line-height: 40px !important;
+  margin: 28px 0 !important;
+  padding: 0 !important;
+}
+
+.flatpickr-calendar.matilda-fp .flatpickr-time .flatpickr-time-separator {
+  font-size: 1.05rem !important;
+  font-weight: 400;
+  line-height: 96px !important;
+  height: 96px !important;
+  display: flex;
+  align-items: center;
+}
+
+.flatpickr-calendar.matilda-fp .numInputWrapper span {
+  border: none !important;
+  height: 26px !important;
+  padding: 0 !important;
+  opacity: 1 !important;
+  position: absolute !important;
+  left: 0;
+  right: 0;
+}
+
+.flatpickr-calendar.matilda-fp .numInputWrapper span.arrowUp,
+.flatpickr-calendar.matilda-fp .numInputWrapper span.arrowDown {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  background: #ffe8f0;
+  border-radius: 0.45rem;
+  width: 100%;
+}
+
+.flatpickr-calendar.matilda-fp .numInputWrapper span.arrowUp {
+  top: 0 !important;
+}
+
+.flatpickr-calendar.matilda-fp .numInputWrapper span.arrowDown {
+  bottom: 0 !important;
+  top: auto !important;
+}
+
+.flatpickr-calendar.matilda-fp .numInputWrapper span.arrowUp:hover,
+.flatpickr-calendar.matilda-fp .numInputWrapper span.arrowDown:hover {
+  background: #ffd0e0;
+}
+
+.flatpickr-calendar.matilda-fp .numInputWrapper span.arrowUp:after {
+  border-left: 7px solid transparent !important;
+  border-right: 7px solid transparent !important;
+  border-bottom: 9px solid #e889ab !important;
+  top: 55% !important;
+  margin-top: -6px !important;
+}
+
+.flatpickr-calendar.matilda-fp .numInputWrapper span.arrowDown:after {
+  border-left: 7px solid transparent !important;
+  border-right: 7px solid transparent !important;
+  border-top: 9px solid #e889ab !important;
+  top: 40% !important;
+  margin-top: 0 !important;
+}
+
+.flatpickr-time input:hover,
+.flatpickr-time .flatpickr-am-pm:hover,
+.flatpickr-time input:focus,
+.flatpickr-time .flatpickr-am-pm:focus {
+  background: #ffe8f0 !important;
+}
+
+.flatpickr-time .flatpickr-time-separator,
+.flatpickr-time .flatpickr-am-pm {
+  color: #d46b92 !important;
+}
+
+.numInputWrapper span.arrowUp:after {
+  border-bottom-color: #e889ab !important;
+}
+
+.numInputWrapper span.arrowDown:after {
+  border-top-color: #e889ab !important;
+}

@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matilda — Restobar</title>
+  <meta name="description" content="Matilda Restobar. Cocina, cócteles y una atmósfera elegante. Reservá tu mesa." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+</head>
+<body class="font-sans text-ink antialiased mesh min-h-screen">
+  <div id="petalField" class="petal-field" aria-hidden="true"></div>
+
+  <!-- Nav -->
+  <header class="relative z-50">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 md:px-8">
+      <a href="#" class="flex items-center gap-3">
+       
+        <span class="font-display text-2xl font-semibold tracking-tight text-ink">Matilda</span>
+      </a>
+      <nav class="hidden items-center gap-8 text-sm text-ink/60 md:flex">
+        <a href="#experiencia" class="transition hover:text-ink">Experiencia</a>
+        <a href="#carta" class="transition hover:text-ink">Carta Online</a>
+        <a href="#cafeteria" class="transition hover:text-ink">Cafetería</a>
+        <a href="#opiniones" class="transition hover:text-ink">Opiniones</a>
+        <a href="#reserva" class="transition hover:text-ink">Reserva</a>
+      </nav>
+      <a href="#reserva" class="btn-ink rounded-full bg-ink px-5 py-2.5 text-sm font-medium text-white">
+        Reservar mesa
+      </a>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+    <!-- Hero -->
+    <section class="mx-auto flex min-h-[88vh] max-w-6xl flex-col items-center justify-center px-5 pb-16 pt-6 text-center md:px-8">
+      <div class="reveal visible">
+        <img
+          src="assets/logo.png"
+          alt="Matilda Restobar"
+          class="mx-auto h-56 w-56 object-contain p-4 drop-shadow-[0_18px_32px_rgba(17,17,17,0.22)] md:h-72 md:w-72 md:p-5"
+        />
+        <p class="mt-10 text-xs font-medium uppercase tracking-[0.28em] text-blush-500">Restobar</p>
+        <h1 class="mt-3 font-display text-5xl font-semibold tracking-tight text-ink md:text-7xl">
+          Matilda
+        </h1>
+        <p class="mx-auto mt-5 max-w-md text-base leading-relaxed text-ink/55 md:text-lg">
+          Cocina cuidada y una atmósfera suave para quedarse un rato más.
+        </p>
+        <div class="mt-6 inline-flex items-center gap-3 rounded-full border border-blush-200 bg-white/70 px-4 py-2 shadow-soft backdrop-blur">
+          <img src="assets/sin-tacc.png" alt="Sin TACC" class="h-10 w-10" />
+          <span class="text-left text-sm font-semibold text-ink">Disponemos de <span class="text-blush-500">menú SIN TACC</span></span>
+        </div>
+        <div class="mt-9 flex flex-wrap items-center justify-center gap-3">
+          
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Experiencia -->
+    <section id="experiencia" class="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
+      <div class="grid gap-10 md:grid-cols-3 md:gap-11">
+        <article class="reveal glass rounded-[2rem] p-10 md:p-12">
+          <p class="text-xs font-medium uppercase tracking-[0.2em] text-blush-500">Ambiente</p>
+          <h2 class="mt-3 font-display text-3xl font-semibold tracking-tight">Luz suave, atención calida</h2>
+          <p class="mt-3 text-sm leading-relaxed text-ink/55">
+            Un espacio pensado para encuentros: íntimo sin ser pequeño, elegante sin esfuerzo. Ideal para una cita, un after office o una noche con amigos.
+          </p>
+        </article>
+        <article class="reveal glass rounded-[2rem] p-10 md:p-12" style="transition-delay:0.08s">
+          <div class="flex items-center justify-between gap-3">
+            <p class="text-xs font-medium uppercase tracking-[0.2em] text-blush-500">Cocina</p>
+           
+          </div>
+          <h2 class="mt-3 font-display text-3xl font-semibold tracking-tight">Platos de alta calidad</h2>
+          <p class="mt-3 text-sm leading-relaxed text-ink/55">
+            Carta de restobar con foco en sabor y presentación. Entradas para picar, principales generosos y postres que cierran la noche con calma.
+            
+          </p>
+        </article>
+        <article class="reveal glass rounded-[2rem] p-10 md:p-12" style="transition-delay:0.14s">
+          <p class="text-xs font-medium uppercase tracking-[0.2em] text-blush-500">Cafetería</p>
+          <h2 class="mt-3 font-display text-3xl font-semibold tracking-tight">Desayunos &amp; Meriendas</h2>
+          <p class="mt-3 text-sm leading-relaxed text-ink/55">
+            Disfruta de un momento unico con un buen cafe acompañado de algunas de nuestras especialidades. 
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Banner -->
+    <section class="mx-auto max-w-6xl px-5 md:px-8">
+      <div class="reveal relative overflow-hidden rounded-[2rem] glass-dark px-9 py-16 text-white shadow-soft md:px-16 md:py-20">
+        <div class="pointer-events-none absolute -right-10 -top-10 h-56 w-56 rounded-full bg-blush-300/30 blur-3xl"></div>
+        <div class="pointer-events-none absolute -bottom-16 left-10 h-48 w-48 rounded-full bg-white/10 blur-3xl"></div>
+        <div class="relative max-w-xl">
+          <p class="text-xs font-medium uppercase tracking-[0.24em] text-blush-200">La casa</p>
+          <h2 class="mt-3 font-display text-4xl font-semibold tracking-tight md:text-5xl">
+            Donde el detalle se nota antes del primer bocado
+          </h2>
+          <p class="mt-4 text-white/85 leading-relaxed">
+            En Matilda cuidamos la bienvenida, el ritmo del servicio y esa sensación de que el tiempo pasa distinto. Vení a conocerla.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Carta -->
+    <section id="carta" class="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
+      <div class="reveal mb-10 flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
+        <div class="max-w-xl">
+          <p class="text-xs font-medium uppercase tracking-[0.24em] text-blush-500">Carta</p>
+          <h2 class="mt-3 font-display text-4xl font-semibold tracking-tight md:text-5xl">Platos polulares</h2>
+          <p class="mt-3 text-ink/55">Una selección de la casa</p>
+        </div>
+        <div class="inline-flex items-center gap-3 rounded-[1.5rem] border border-blush-200 bg-white/80 px-4 py-3 shadow-soft backdrop-blur">
+          <img src="assets/sin-tacc.png" alt="Logo Sin TACC" class="h-14 w-14" />
+          <div class="text-left">
+            <p class="text-sm font-semibold text-ink">Menú SIN TACC</p>
+            <p class="text-xs text-ink/50">Menú con el cuidado especial que necesitas</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid gap-9 md:grid-cols-2 md:gap-10">
+        <div class="reveal rounded-[2rem] border border-blush-100 bg-white/90 p-9 panel-card backdrop-blur md:p-11">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <h3 class="font-display text-2xl font-semibold">Sorrentinos de ternera</h3>
+              <p class="mt-2 text-sm text-ink/50">Pasta casera, acompañadas de riquísimas salsas a elección.</p>
+            </div>
+            <span class="rounded-full bg-blush-100 px-3 py-1 text-xs font-semibold text-blush-500">Pastas</span>
+          </div>
+        </div>
+        <div class="reveal rounded-[2rem] border border-blush-100 bg-white/90 p-9 panel-card backdrop-blur md:p-11">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <h3 class="font-display text-2xl font-semibold">Pizzas Ovaladas</h3>
+              <p class="mt-2 text-sm text-ink/50">Masa madre, con ingredientes frescos y una corteza crujiente.</p>
+            </div>
+            <span class="rounded-full bg-blush-100 px-3 py-1 text-xs font-semibold text-blush-500">Pizzas</span>
+          </div>
+        </div>
+        <div class="reveal rounded-[2rem] border border-blush-100 bg-white/90 p-9 panel-card backdrop-blur md:p-11">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <h3 class="font-display text-2xl font-semibold">Ensaldas</h3>
+              <p class="mt-2 text-sm text-ink/50">Ensaladas frescas y con presentacion gourmet</p>
+            </div>
+            <span class="rounded-full bg-blush-100 px-3 py-1 text-xs font-semibold text-blush-500">Ensaladas</span>
+          </div>
+        </div>
+        <div class="reveal rounded-[2rem] border border-blush-100 bg-white/90 p-9 panel-card backdrop-blur md:p-11">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <h3 class="font-display text-2xl font-semibold">Rabas</h3>
+              <p class="mt-2 text-sm text-ink/50">La especialidad de la casa, excelente opción para compartir.</p>
+            </div>
+            <span class="rounded-full bg-blush-100 px-3 py-1 text-xs font-semibold text-blush-500">Rabas</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal mt-10 flex justify-center">
+        <a
+          href="#"
+          class="btn-blush inline-flex items-center justify-center rounded-full bg-blush-300 px-6 py-3 text-sm font-semibold text-white"
+        >
+          Ver carta completa
+        </a>
+      </div>
+    </section>
+
+    <!-- Cafetería -->
+    <section id="cafeteria" class="mx-auto max-w-6xl px-5 pb-20 md:px-8 md:pb-28">
+      <div class="reveal mb-12 max-w-xl">
+        <p class="text-xs font-medium uppercase tracking-[0.24em] text-blush-500">Cafetería</p>
+        <h2 class="mt-3 font-display text-4xl font-semibold tracking-tight md:text-5xl">Especialidad en cafetería</h2>
+        <p class="mt-3 text-ink/55">Café de especialidad, dulces de casa y momentos para disfrutar con calma.</p>
+      </div>
+
+      <div class="grid gap-9 md:grid-cols-2 md:gap-10">
+        <div class="reveal rounded-[2rem] border border-blush-100 bg-white/90 p-9 panel-card backdrop-blur md:p-11">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <h3 class="font-display text-2xl font-semibold">Café de especialidad</h3>
+              <p class="mt-2 text-sm text-ink/50">Espresso, cortado, latte y filtrados preparados con grano seleccionado</p>
+            </div>
+            <span class="rounded-full bg-blush-100 px-3 py-1 text-xs font-semibold text-blush-500">Café</span>
+          </div>
+        </div>
+        <div class="reveal rounded-[2rem] border border-blush-100 bg-white/90 p-9 panel-card backdrop-blur md:p-11">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <h3 class="font-display text-2xl font-semibold">Cappuccino</h3>
+              <p class="mt-2 text-sm text-ink/50">Espuma sedosa, equilibrio perfecto y presentación de casa</p>
+            </div>
+            <span class="rounded-full bg-blush-100 px-3 py-1 text-xs font-semibold text-blush-500">Clásico</span>
+          </div>
+        </div>
+        <div class="reveal rounded-[2rem] border border-blush-100 bg-white/90 p-9 panel-card backdrop-blur md:p-11">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <h3 class="font-display text-2xl font-semibold">Medialunas caseras</h3>
+              <p class="mt-2 text-sm text-ink/50">Horneadas cada día para acompañar tu infusión</p>
+            </div>
+            <span class="rounded-full bg-blush-100 px-3 py-1 text-xs font-semibold text-blush-500">Horneados</span>
+          </div>
+        </div>
+        <div class="reveal rounded-[2rem] border border-blush-100 bg-white/90 p-9 panel-card backdrop-blur md:p-11">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <h3 class="font-display text-2xl font-semibold">Tortas de la casa</h3>
+              <p class="mt-2 text-sm text-ink/50">Elaboración de alta calidad, el permitido que te espera</p>
+            </div>
+            <span class="rounded-full bg-blush-100 px-3 py-1 text-xs font-semibold text-blush-500">Dulce</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Opiniones Google -->
+    <section id="opiniones" class="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-24">
+      <div class="reveal mb-10 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+        <div>
+          <p class="text-xs font-medium uppercase tracking-[0.24em] text-blush-500">Opiniones</p>
+          <h2 class="mt-3 font-display text-4xl font-semibold tracking-tight md:text-5xl">Lo que dicen nuestros clientes</h2>
+          <div class="mt-4 flex flex-wrap items-center gap-3">
+            <span class="text-sm font-semibold text-ink">4,5</span>
+            <span class="stars stars-4-5 text-lg" aria-label="4,5 de 5 estrellas" role="img"></span>
+            <span class="text-sm font-medium text-ink/70">Valoraciones destacadas de Matilda Restobar</span>
+          </div>
+        </div>
+        <a
+          href="https://www.google.com/search?q=matilda+restobar&si=APenkKm7iecQ4G6P-TsbSMFKIQtv3EFIqRAFw-i8uEbk55Z-_1rh10dsiJJMYX2KE_JEZlPby8hlSG1aIy9aaQX7M7BESev3OFA8rMPjZ6-evQtIX41TmZxkFBO_HCUlAooWCMQQ7OJQSZl3AJQCzqL7CKHkPTk3fA%3D%3D"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-blush inline-flex items-center justify-center rounded-full bg-blush-300 px-5 py-2.5 text-sm font-semibold text-white"
+        >
+          Ver en Google
+        </a>
+      </div>
+
+      <div class="grid gap-9 md:grid-cols-3 md:gap-10">
+        <article class="reveal glass rounded-[2rem] p-9 md:p-11">
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="font-semibold">Laura M.</p>
+              <p class="text-xs text-ink/40">Google</p>
+            </div>
+            <span class="stars text-sm">★★★★★</span>
+          </div>
+          <p class="mt-4 text-sm leading-relaxed text-ink/60">
+            “Ambiente hermoso y muy cuidado. La comida salió impecable y los cócteles son un 10. Ideal para una noche especial.”
+          </p>
+        </article>
+        <article class="reveal glass rounded-[2rem] p-9 md:p-11" style="transition-delay:0.08s">
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="font-semibold">Diego R.</p>
+              <p class="text-xs text-ink/40">Google</p>
+            </div>
+            <span class="stars text-sm">★★★★★</span>
+          </div>
+          <p class="mt-4 text-sm leading-relaxed text-ink/60">
+            “Excelente atención desde que entrás. Platos bien presentados, porciones justas y una barra que se luce. Volveremos.”
+          </p>
+        </article>
+        <article class="reveal glass rounded-[2rem] p-9 md:p-11" style="transition-delay:0.14s">
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="font-semibold">Camila S.</p>
+              <p class="text-xs text-ink/40">Google</p>
+            </div>
+            <span class="stars text-sm">★★★★★</span>
+          </div>
+          <p class="mt-4 text-sm leading-relaxed text-ink/60">
+            “Lugar elegante sin ser frío. Fuimos con amigas, pedimos para compartir y todo estuvo delicioso. Reservá porque se llena.”
+          </p>
+        </article>
+      </div>
+      <p class="reveal mt-5 text-center text-xs text-ink/40">
+        Las reseñas se muestran a modo de muestra en la landing. Tocá “Ver en Google” para leer las opiniones publicadas.
+      </p>
+    </section>
+
+    <!-- Reserva -->
+    <section id="reserva" class="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-24">
+      <div class="reveal overflow-hidden rounded-[2rem] border border-blush-100 bg-white/90 p-11 panel-card backdrop-blur md:p-16">
+        <div class="grid gap-12 lg:grid-cols-2 lg:items-start lg:gap-14">
+          <div class="flex h-full flex-col">
+            <p class="text-xs font-medium uppercase tracking-[0.24em] text-blush-500">Reserva</p>
+            <h2 class="mt-3 font-display text-4xl font-semibold tracking-tight md:text-5xl">Reservá tu mesa</h2>
+            <p class="mt-4 max-w-md text-ink/55 leading-relaxed">
+              Contanos día, horario y cantidad de personas. Te confirmamos a la brevedad.
+            </p>
+            <p class="mt-6 text-sm text-ink/60">
+              <span class="font-medium text-ink">Horario orientativo</span> · Martes a domingo, 09:00 a 23:00
+            </p>
+
+            <form id="reserveForm" class="mt-8 flex flex-1 flex-col space-y-4">
+              <div class="grid gap-4 sm:grid-cols-2">
+                <div>
+                  <label class="mb-1.5 block text-xs font-medium uppercase tracking-wider text-ink/45" for="name">Nombre</label>
+                  <input id="name" name="name" required class="w-full rounded-2xl border border-ink/10 bg-soft px-4 py-3 text-sm outline-none ring-blush-300 focus:ring-2" placeholder="Tu nombre" />
+                </div>
+                <div>
+                  <label class="mb-1.5 block text-xs font-medium uppercase tracking-wider text-ink/45" for="people">Personas</label>
+                  <input id="people" name="people" type="number" min="1" max="20" required class="w-full rounded-2xl border border-ink/10 bg-soft px-4 py-3 text-sm outline-none ring-blush-300 focus:ring-2" placeholder="2" />
+                </div>
+              </div>
+              <div class="grid gap-4 sm:grid-cols-2">
+                <div>
+                  <label class="mb-1.5 block text-xs font-medium uppercase tracking-wider text-ink/45" for="date">Fecha</label>
+                  <input id="date" name="date" type="text" required placeholder="Elegí la fecha" class="w-full rounded-2xl border border-ink/10 bg-soft px-4 py-3 text-sm outline-none ring-blush-300 focus:ring-2" />
+                </div>
+                <div>
+                  <label class="mb-1.5 block text-xs font-medium uppercase tracking-wider text-ink/45" for="time">Hora</label>
+                  <input id="time" name="time" type="text" required placeholder="Elegí la hora" class="w-full rounded-2xl border border-ink/10 bg-soft px-4 py-3 text-sm outline-none ring-blush-300 focus:ring-2" />
+                </div>
+              </div>
+              <div>
+                <label class="mb-1.5 block text-xs font-medium uppercase tracking-wider text-ink/45" for="note">Nota</label>
+                <textarea id="note" name="note" rows="3" class="w-full resize-none rounded-2xl border border-ink/10 bg-soft px-4 py-3 text-sm outline-none ring-blush-300 focus:ring-2" placeholder="Alergias, celebración, preferencia de mesa…"></textarea>
+              </div>
+              <div class="mt-auto pt-2">
+                <button
+                  type="submit"
+                  class="inline-flex w-full items-center justify-center gap-2.5 rounded-full border border-[#2f6b45] bg-[#2f6b45] px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-[#275a3a]"
+                  aria-label="Enviar reserva por WhatsApp"
+                >
+                  <svg class="h-5 w-5 shrink-0 overflow-visible" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+                    <path d="M16.04 3C9.37 3 4 8.37 4 15.04c0 2.14.56 4.23 1.63 6.07L4 29l8.09-2.12A12.96 12.96 0 0 0 16.04 27C22.71 27 28 21.63 28 14.96 28 8.37 22.71 3 16.04 3zm7.06 17.17c-.29.83-1.71 1.51-2.36 1.61-.6.09-1.35.12-2.18-.13-.5-.16-1.15-.38-1.98-.74-3.48-1.5-5.75-5.01-5.92-5.24-.17-.23-1.4-1.87-1.4-3.56 0-1.69.89-2.53 1.21-2.88.31-.35.7-.44.93-.44h.67c.22 0 .5-.08.78.6.29.71 1 2.44 1.09 2.62.09.17.15.38.02.61-.12.23-.18.38-.35.58-.17.21-.38.46-.54.62-.17.17-.35.35-.15.7.21.35.92 1.51 1.97 2.45 1.35 1.21 2.49 1.59 2.84 1.76.35.17.56.14.77-.09.21-.23.89-1.04 1.13-1.39.24-.35.49-.29.82-.17.33.12 2.1.99 2.46 1.17.35.17.6.27.68.42.1.16.1.9-.2 1.73z"/>
+                  </svg>
+                  Enviar por WhatsApp
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <div class="flex h-full flex-col">
+            <p class="text-xs font-medium uppercase tracking-[0.24em] text-blush-500">Ubicación</p>
+            <h2 class="mt-3 font-display text-4xl font-semibold tracking-tight md:text-5xl">Cómo llegar</h2>
+            <p class="mt-4 text-ink/55 leading-relaxed">
+              Matilda Resto-Bar
+            </p>
+            <a
+              href="https://www.google.com/maps/place/Matilda+Resto-Bar/@-31.0921585,-64.4738259,17z/data=!4m14!1m7!3m6!1s0x942d8538e0879c7f:0x7377815bcc67ffb0!2sMatilda+Resto-Bar!8m2!3d-31.0921585!4d-64.4738259!16s%2Fg%2F11rfsgf5ch!3m5!1s0x942d8538e0879c7f:0x7377815bcc67ffb0!8m2!3d-31.0921585!4d-64.4738259!16s%2Fg%2F11rfsgf5ch?entry=ttu"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-2 inline-flex text-sm font-medium text-blush-500 transition hover:text-blush-600"
+            >
+              Ver en Google Maps
+            </a>
+            <div class="mt-6 min-h-[280px] flex-1 overflow-hidden rounded-[1.5rem] border border-blush-100 bg-soft">
+              <iframe
+                title="Mapa de Matilda Resto-Bar en Google Maps"
+                class="h-full min-h-[280px] w-full border-0 lg:min-h-[420px]"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+                src="https://www.google.com/maps?q=Matilda+Resto-Bar,@-31.0921585,-64.4738259&z=17&hl=es&output=embed"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="relative z-10 border-t border-blush-100/80">
+    <div class="mx-auto flex max-w-6xl flex-col items-center gap-4 px-5 py-10 text-center md:flex-row md:justify-between md:text-left md:px-8">
+      <div class="flex items-center gap-3">
+        <img src="assets/logo.png" alt="Matilda" class="h-14 w-14 object-contain p-1.5" />
+        <div>
+          <p class="font-display text-xl font-semibold">Matilda</p>
+          <p class="text-xs text-ink/45">Restobar</p>
+        </div>
+      </div>
+      <p class="text-sm text-ink/40">© <span id="y"></span> Matilda. Todos los derechos reservados.</p>
+      <div class="flex gap-5 text-sm text-ink/50">
+        <a href="#carta" class="hover:text-ink">Carta</a>
+        <a href="#opiniones" class="hover:text-ink">Opiniones</a>
+        <a href="#reserva" class="hover:text-ink">Reserva</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr/dist/l10n/es.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
